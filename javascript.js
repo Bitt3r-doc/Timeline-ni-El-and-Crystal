@@ -15,7 +15,7 @@ const path = [
 plane.style.left = path[0].x + "px";
 plane.style.top = path[0].y + "px";
 
-const extraScroll = 500;
+const extraScroll = 800;
 
 plane.addEventListener("click", () => {
 
