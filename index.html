@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Timeline ni El and Crystal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="timeline">
+
+  <div class="item left">
+    <div class="content">
+      <img src="pics/1st.jpg">
+      <p>
+       It all started with two kids, Crystal and EL, its our picture taken back nung bata pa tayo not knowing na magiging
+        ganito tayo ka important sa isat isa someday and mag eend up changing each others lives together. 
+        Back then po we were just two innocent kids na hindi alam na one day magiging sobrang close natin and
+         makakagawa tayo ng napakaraming memories together sometimes naiisip ko po how life works in such unexpected ways 
+         because out of all the people in the world, ikaw pala yung magiging comfort ko, magiging favorite person ko, 
+         and yung taong makakasama ko through so many memories, happy moments, fights, late night talks, and everything in 
+         between  honestly po baby it makes me so happy knowing that our story started from something so simple yet became one 
+         of the most special things ive ever experienced galing pumili ng crush ng bebe ko and thank you rin kali ffb mo bebe
+          dahil pinagtripan ka nil ana crush moko :>:>:>
+      </p>
+    </div>
+  </div>
+
+  <div class="item right">
+    <div class="content">
+      <img src="pics/2nd.jpg">
+      <p>
+       This was during our Grade 10 graduation po baby ko, and honestly dito palang tayo talagang nag sisimulang magkakilala po.
+        We were still awkward pa and shy type pa non ako hehe  and hindi pa natin alam paano magiging closeness natin with 
+        each other pero habang tumatagal po parang mas lalo kitang gustong makilala thats why nagligaw ako hehe <3<3<3. 
+        Hindi natin napapansin nun pero may something special na pala slowly growing between us po kulang nalang label AHAHHA
+      </p>
+    </div>
+  </div>
+
+  <div class="item left">
+    <div class="content">
+      <img src="pics/3rd.jpg">
+      <p>
+        Our first date po baby ko was honestly one of the most unforgettable moments for me po kasi putek parang patay ako jan taena ka payat ko jannn T-T T-T T-T.
+        Parehas tayong kinakabahan(kasi shy type Talaga ako), awkward, and hindi alam gagawin
+        BWHAHAHAHA lalo na kali ffb mo nahihiya ako pero thats what made it so special po baby hehe .
+        Kahit nahihiya tayo nun, i still had so much fun being with you po. I remember thinking that time na
+        super saya kooo kaya thank you poo bebe koo <3<3<3
+      </p>
+    </div>
+  </div>
+
+  <div class="item right">
+    <div class="content">
+      <img src="pics/4th.jpg">
+      <p>
+       Dito naman Era Grow a Garden and naglalato tayo  lagi and nagpupuyat kakahintay ng  updates and honestly one of my favorite things po baby ko.
+        Naging very special yung rolbox sakin because ikaw yung kasama ko.
+         Now CODM nmn nilalaro natin super happy me dahil kalaro ko baby koo and binubuhat ko sya lagi mwuaa mwuaaa
+      </p>
+    </div>
+  </div>
+
+  <div class="item left">
+    <div class="content">
+      <img src="pics/5th.jpg">
+      <p>
+       This part po baby was honestly one of the hardest moments for us. 
+       We had a really big argument po and i genuinely thought na baka mawalan tayo ng gana sa isat isa or baka gusto na natin mag cool off. 
+       Ang sakit po nung time na yun because i hate the thought of losing you po baby ko  but despite everything po, 
+       we still chose each other. We fixed things, we stayed, and we tried to understand each other more.
+       Dun ko po narealize na kahit may hard times tayo, ikaw parin yung taong gusto kong piliin and ayusin lahat kasama <3<3<3
+      </p>
+    </div>
+  </div>
+
+  <div class="item right">
+    <div class="content">
+      <img src="pics/6th.jpg">
+      <p>
+       Our Senior High prom po baby ko was honestly one of the happiest nights for me po  Sobrang saya ko nung gabing yun 
+       and SUPER GANDA NG BABY KOOO. And honestly po,
+        you looked so beautiful that night  like sobra. 
+        I remember looking at you and thinking na ang swerte ko kasi ikaw yung kasama ko that time. 
+        Everything felt so special po baby ko and i don’t think i’ll ever forget how happy i felt that night being beside you 
+        and sorry po baby dahil ginalit po kita nung prom :(
+      </p>
+    </div>
+  </div>
+
+  <div class="item left">
+    <div class="content">
+      <img src="pics/7th.jpg">
+      <p>
+        This naman pictorial date naming ng baby ko favorite memories with you(plus ang POGI natin dalawa) 
+         penk na penk yung matching colors ng  outfits and honestly po me is very masaya and busog  ng buong day.
+         Thank you po baby for teaching me all those poses kasi honestly hindi ko naman talaga alam ginagawa ko T-T T-T T-T . 
+      </p>
+    </div>
+  </div>
+
+  <!-- airplane -->
+  <img id="plane" src="pics/pin.png">
+
+</div>
+
+<!-- MUSIC -->
+<audio id="bg-music" loop>
+  <source src="music/NIKI - Every Summertime (Lyrics) Every year we get older.mp3" type="audio/mp3">
+</audio>
+
+<!-- BUTTON -->
+<button id="music-btn">▶ Play Me :)</button>
+
+<script>
+  const music = document.getElementById("bg-music");
+  const btn = document.getElementById("music-btn");
+
+  btn.addEventListener("click", () => {
+
+    if (music.paused) {
+      music.play();
+      btn.innerHTML = "⏸ STOP";
+    } else {
+      music.pause();
+      btn.innerHTML = "▶ Play Me :)";
+    }
+
+  });
+</script>
+
+<script src="javascript.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  background: #F8C8DC;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* timeline container */
+.timeline {
+  position: relative;
+  width: 1100px;
+  margin: 50px auto;
+}
+
+/* each item */
+.item {
+  width: 100%;
+  margin: 180px 0;
+}
+
+/* content layout */
+.content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* images */
+.content img {
+  width: 350px;
+  min-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* text */
+.content p {
+  flex: 1;
+  max-width: 900px;
+  font-size: 20px;
+  color: #333;
+  line-height: 1.8;
+}
+
+/* MORE ZIGZAG */
+.left {
+  transform: translateX(-220px);
+}
+
+.right {
+  transform: translateX(220px);
+}
+
+/* reverse right side */
+.right .content {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+/* airplane */
+#plane {
+  position: absolute;
+  width: 60px;
+  top: 0;
+  left: -100px;
+  transition: all 1s ease;
+  cursor: pointer;
+  z-index: 10;
+}
+
+#plane:hover {
+  transform: scale(1.2);
+}
+
+/* music button */
+#music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+
+  background: white;
+  color: #ff4f81;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+  transition: 0.3s;
+}
+
+#music-btn:hover {
+  transform: scale(1.05);
+}
